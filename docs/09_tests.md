@@ -5,7 +5,7 @@
 Un **test** est un petit programme qui vérifie qu'une règle est respectée et
 qui crie si ce n'est plus le cas. Les tests tournent à deux endroits :
 
-1. **Sur ton ordinateur**, quand tu tapes la commande ci-dessous.
+1. **Sur l'ordinateur**, avec la commande ci-dessous.
 2. **Sur GitHub (GitHub Actions)**, tout seuls, à chaque `git push`. Le
    résultat apparaît dans l'onglet **Actions** du dépôt et sur le badge du README.
 
@@ -34,7 +34,7 @@ Chaque vente piège y est mise **exprès** pour vérifier une règle :
 | Ancien DPE remplacé, placé **plus près** que le nouveau | écarté (R3) ; s'il ne l'était pas, il gagnerait et le test échouerait |
 | Testville-B : 5 ventes F/G seulement | commune non classée (R6, A2) |
 
-Les prix ont été choisis pour que le résultat se calcule **à la main** :
+Les prix ont été choisis pour que le résultat se calcule **sans le programme** :
 médiane F/G = 1 550 €/m², médiane A-D = 2 550 €/m²,
 écart = (1 550 − 2 550) / 2 550 = **−39,2 %**. Les tests vérifient que la
 table finale, le fichier exporté et le tableau de bord affichent exactement ces
@@ -44,9 +44,9 @@ chiffres (A4).
 
 | Fichier | Nombre | Ce qu'il vérifie |
 |---|---|---|
-| [test_chaine.py](../tests/test_chaine.py) | 16 | toute la chaîne dbt sur le mini jeu : les 31 tests dbt passent, ventes comptées une fois, exclusions, liaison, seuil de 10 ventes, chiffres calculés à la main, export identique à la table finale |
+| [test_chaine.py](../tests/test_chaine.py) | 16 | toute la chaîne dbt sur le mini jeu : les 31 tests dbt passent, ventes comptées une fois, exclusions, liaison, seuil de 10 ventes, chiffres calculés à part, export identique à la table finale |
 | [test_vie_privee.py](../tests/test_vie_privee.py) | 3 | le fichier **réellement publié** (`app/donnees/`) et l'export de test : seulement les colonnes autorisées, aucune colonne d'adresse ou d'identifiant, toujours au moins 10 ventes par groupe, chiffres cohérents (A3) |
-| [test_tableau_de_bord.py](../tests/test_tableau_de_bord.py) | 4 | le tableau de bord, sans navigateur : aucune erreur, avertissement visible (A6, vérifié à la main jusqu'ici, maintenant automatique), chiffres affichés exacts, message si aucun résultat, couleurs de la carte |
+| [test_tableau_de_bord.py](../tests/test_tableau_de_bord.py) | 4 | le tableau de bord, sans navigateur : aucune erreur, avertissement visible (A6, contrôle maintenant automatique), chiffres affichés exacts, message si aucun résultat, couleurs de la carte |
 
 S'y ajoutent les **31 tests dbt** (écrits aux étapes précédentes : unicité,
 valeurs non vides, valeurs autorisées, liens entre tables, taux de numéros
@@ -56,8 +56,8 @@ mini jeu dans pytest, et sur les vraies données avec `dbt build`.
 ## Vérifié le 23/12/2026
 
 - `pytest tests` : **23 passed** sur le mini jeu.
-- **Test du test** : j'ai désactivé exprès l'exclusion des DPE remplacés
-  dans `stg_dpe.sql`. Résultat : 3 tests échouent (dont le calcul à la main).
+- **Test du test** : l'exclusion des DPE remplacés a été désactivée exprès
+  dans `stg_dpe.sql`. Résultat : 3 tests échouent (dont le calcul fait à part).
   Code remis à l'identique ensuite.
 - `dbt build` sur les vraies données (44, 59, 69) : **PASS=38** (7 modèles +
   31 tests), aucune erreur.

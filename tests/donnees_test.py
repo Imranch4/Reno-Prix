@@ -3,7 +3,7 @@ Mini jeu de données de TEST, entièrement inventé (ce ne sont pas de vraies ve
 
 Département fictif "99", communes fictives "Testville-A" (99001) et
 "Testville-B" (99002). Chaque vente sert à vérifier une règle précise, et les
-résultats attendus sont calculés à la main ci-dessous (dictionnaire ATTENDU).
+résultats attendus sont calculés à part, ci-dessous (dictionnaire ATTENDU).
 
 Commune A, maisons de 100 m², vendues le 15/06/2024, DPE du 10/01/2024 :
   - 12 ventes F/G à 1 000, 1 100, ..., 2 100 €/m²  -> médiane 1 550 €/m²

@@ -48,7 +48,7 @@ flowchart LR
 1. **Sources** : DVF (les ventes) et DPE (les diagnostics), gratuites, sous
    Licence Ouverte 2.0.
 2. **Téléchargement** : des scripts Python récupèrent les fichiers bruts et les
-   rangent dans `data/raw/`. Ces fichiers restent sur ton PC et ne vont jamais
+   rangent dans `data/raw/`. Ces fichiers restent sur le PC et ne vont jamais
    sur GitHub.
 3. **Transformation** : DuckDB lit les fichiers bruts, et dbt enchaîne les
    requêtes SQL en trois couches :
@@ -73,7 +73,7 @@ flowchart LR
 | **dbt** | organiser les requêtes SQL en étapes, dans l'ordre, et les tester | le « chef d'orchestre » des requêtes SQL |
 | **Streamlit** | le tableau de bord web (carte, filtres, tableau) | crée une page web interactive en Python |
 | **Git** | garder l'historique de chaque changement | la « machine à remonter le temps » du code |
-| **GitHub** | héberger le code en ligne et suivre les tâches (GitHub Projects) | le site où vit ton projet, visible par les recruteurs |
+| **GitHub** | héberger le code en ligne et suivre les tâches (GitHub Projects) | le site où vit le projet |
 | **GitHub Actions** | lancer les tests automatiquement à chaque `git push` | un robot qui vérifie que rien n'est cassé |
 
 ## 4. Les dossiers du projet
@@ -113,7 +113,7 @@ Les dossiers `dbt/`, `app/`, `tests/` et `.github/` seront créés aux étapes 6
   le PC. C'est plus léger, et aucune adresse ne peut fuiter.
 - **Les tests automatiques** (GitHub Actions) ne peuvent pas télécharger des
   centaines de Mo à chaque `push`. Ils tourneront donc sur un **mini jeu de
-  données de test**, écrit à la main et signalé comme tel.
+  données de test**, inventé et signalé comme tel.
 
 ## 6. Points encore à vérifier
 

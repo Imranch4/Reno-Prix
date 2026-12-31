@@ -88,7 +88,7 @@ Méthode complète : [cahier des charges](docs/03_cahier_des_charges.md),
   autorisées, liens entre tables, contrôle de liaison ≥ 80 % par département,
   seuil de 10 ventes.
 - **23 tests Python (pytest)** sur un **mini jeu de données inventé**, où chaque
-  vente piège vérifie une règle, avec un résultat calculé à la main (−39,2 %)
+  vente piège vérifie une règle, avec un résultat calculé à part (−39,2 %)
   que la table finale, l'export et le tableau de bord doivent afficher.
 - **GitHub Actions** relance tous ces tests à chaque `git push`.
 - Les tests ont été testés : quand on casse exprès une règle, ils échouent.
