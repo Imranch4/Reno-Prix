@@ -63,7 +63,7 @@ def test_commune_sans_assez_de_ventes_non_classee(chaine_test):
 
 
 def test_chiffres_calcules_a_la_main(chaine_test):
-    """R4, R5, R7 : médianes et écart identiques au calcul fait à la main."""
+    """R4, R5, R7 : médianes et écart identiques au calcul fait à part."""
     attendu = chaine_test["attendu"]
     df = chaine_test["con"].sql("select * from mart_resultats_commune").df()
     assert len(df) == attendu["nb_resultats"]
