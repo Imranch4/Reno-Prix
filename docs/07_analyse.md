@@ -121,15 +121,6 @@ quoi que ce soit. Pour cela, il faudrait au minimum comparer des logements de
 même époque et de même taille, ou suivre des logements avant et après travaux.
 Ce serait une piste pour une version 2.
 
-## 6. Autres limites
-
-- Seules les ventes reliées à un DPE sont utilisées (environ une sur cinq),
-  et elles peuvent ne pas représenter tout le marché.
-- Les fourchettes ne tiennent compte que du hasard de l'échantillon, pas des
-  erreurs de liaison vente ↔ DPE.
-- Dans le Rhône, le contrôle de liaison est juste au seuil (80,0 %).
-- Dans Lyon, chaque arrondissement est traité comme une commune.
-
 ## Refaire l'analyse
 
 ```

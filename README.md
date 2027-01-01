@@ -13,13 +13,12 @@ dans le Nord (59), le Rhône (69) et la Loire-Atlantique (44), ventes 2022 à 20
 
 ![Tests](https://github.com/Imranch4/R-noPrix/actions/workflows/tests.yml/badge.svg)
 
-> ⚠️ **Un écart de prix ne prouve pas que la rénovation en est la cause.**
-> Les logements F/G sont en général beaucoup plus anciens et plus petits que
-> les A-D. L'écart mesuré mélange l'effet du DPE et ces autres différences.
-
 ![Vue d'ensemble du tableau de bord : carte des écarts et fourchettes](docs/images/vue_ensemble.png)
 
 ## Résultats
+
+**Dans 74 cas sur 134, les logements F/G se vendent nettement moins cher.** Le
+résultat le plus net : les maisons du Nord, avec un écart médian de −21,7 %.
 
 134 couples « commune + type de bien » ont au moins 10 ventes F/G et 10 ventes
 A-D reliées à un DPE. Pour chacun : écart de prix médian au m² entre F/G et
@@ -39,11 +38,12 @@ A-D, avec une fourchette à 95 % (bootstrap, 1 000 tirages).
   se vendent moins cher au m² que les A-D de la même commune.
 - C'est le plus net pour les **maisons du Nord** : 47 communes sur 61, écart
   médian −21,7 %.
-- Pour les **maisons du Rhône**, on ne peut presque rien conclure : 8 communes,
-  dont 7 écarts incertains.
+- Pour les **maisons du Rhône**, les données sont encore trop peu nombreuses :
+  7 écarts sur 8 sont incertains.
 - Les F/G sont **beaucoup plus anciens** : plus de 94 % ont été construits avant
   1975 dans chaque groupe (année médiane vers 1950, contre 1970 à 1989 pour les
-  A-D). C'est la raison principale de l'avertissement ci-dessus.
+  A-D). Ils sont aussi plus petits. L'écart mesure donc le DPE et ces différences ensemble :
+  il dit où étudier en premier, pas combien une rénovation rapporterait.
 
 Détail et top des communes : [docs/07_analyse.md](docs/07_analyse.md).
 
@@ -109,23 +109,14 @@ Détail : [docs/09_tests.md](docs/09_tests.md).
   un avis juridique : voir [docs/10_mise_en_ligne.md](docs/10_mise_en_ligne.md).
 - Code : [licence MIT](LICENSE). Elle ne couvre pas les données, qui gardent la leur.
 
-## Limites
+## Périmètre et suite
 
-- **Pas de lien de cause à effet** : l'outil dit où étudier en premier, pas
-  combien une rénovation rapporterait. Il faudrait comparer des logements de
-  même époque et de même taille, ou suivre des logements avant et après
-  travaux (piste pour une version 2).
-- Environ **une vente sur cinq** seulement est reliée à un DPE (20,7 % à
-  22,2 % selon le département). Ces ventes peuvent ne pas représenter tout le
-  marché.
-- Les fourchettes ne tiennent compte que du hasard de l'échantillon, pas des
-  erreurs de liaison. Avec 134 fourchettes à 95 %, on s'attend à ce que 6 ou 7
-  se trompent par simple hasard.
-- Dans le Rhône, le contrôle de liaison est juste au seuil (80,0 %). Pour les
-  appartements, un même numéro de rue ne prouve pas que c'est le bon logement.
-- Lyon est traité par arrondissement. 3 codes de commune DVF ne sont pas dans
-  la liste actuelle des communes (probablement des communes fusionnées, non
-  vérifié) : leurs ventes risquent de ne pas trouver leur DPE.
+- **Périmètre :** trois départements, les ventes de 2022 à 2025, et celles reliées
+  à un DPE, soit environ une sur cinq.
+- **La suite :** comparer des logements de même époque et de même taille, pour
+  séparer l'effet du DPE de celui de l'âge.
+
+Le détail est dans [Périmètre et suite](docs/perimetre.md).
 
 ## Refaire le projet
 
