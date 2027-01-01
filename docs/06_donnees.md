@@ -77,23 +77,7 @@ A à D** :
   10 ventes par groupe. Une « médiane » de 1 ou 2 ventes serait le prix d'une
   vente précise.
 
-## 6. Limites connues
-
-- Seulement **une vente sur cinq environ** est reliée à un DPE. Les ventes non
-  reliées peuvent être différentes des autres : les résultats décrivent les
-  ventes reliées, pas tout le marché.
-- Le Rhône est **juste au seuil** de 80 % de numéros identiques.
-- Pour les appartements, un numéro de rue identique ne prouve pas que c'est le
-  bon logement : deux appartements du même immeuble ont le même numéro.
-- Certaines ventes avaient plusieurs DPE candidats aux étiquettes différentes.
-  On a gardé celui dont la surface est la plus proche, ce qui reste incertain.
-- 3 codes de commune DVF (69152, 69159, 59070) ne sont pas dans la liste
-  actuelle des communes : ce sont probablement d'anciennes communes fusionnées
-  (non vérifié). Leurs ventes risquent de ne pas trouver leur DPE.
-- 61 DPE du Rhône portent le code de Lyon sans arrondissement (69123) : ils ne
-  peuvent pas être reliés.
-
-## 7. Tout refaire
+## 6. Tout refaire
 
 ```
 .venv\Scripts\python.exe src\telecharger_donnees.py --departement 44

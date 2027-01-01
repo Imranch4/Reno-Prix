@@ -69,14 +69,3 @@ mini jeu dans pytest, et sur les vraies données avec `dbt build`.
   `data/raw` et écrit `data/reno_prix.duckdb`.
 - `exporter_resultats.py` accepte `--base` et `--sortie`.
 - Le tableau de bord accepte `RENO_PRIX_DONNEES` et un code de département inconnu.
-
-## Limites
-
-- Le mini jeu ne couvre que des cas prévus ; un cas réel imprévu peut passer
-  au travers. Les tests dbt sur les vraies données restent donc nécessaires.
-- Le tirage au sort de la fourchette à 95 % est vérifié seulement par
-  « l'écart est dans sa fourchette », pas par une valeur exacte.
-- GitHub Actions a besoin d'Internet pour installer l'extension spatiale de
-  DuckDB. Le service est gratuit pour un dépôt public ; pour un dépôt privé,
-  GitHub offre un quota gratuit de minutes par mois (largement suffisant ici :
-  un passage dure quelques minutes).

@@ -42,8 +42,3 @@ Le navigateur s'ouvre sur `http://localhost:8501`. Pour arrêter, appuie sur
   pour un fond blanc.
 - **La fourchette est montrée partout** (graphique, tableau, infobulle) : un
   écart ne se lit jamais seul.
-
-## Limites
-
-- À Lyon, les points des 9 arrondissements se chevauchent : il faut zoomer.
-- La carte de fond (CARTO, OpenStreetMap) est chargée depuis Internet.
